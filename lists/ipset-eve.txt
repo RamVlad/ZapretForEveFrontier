@@ -1,0 +1,3 @@
+# EVE Frontier game server (stillness.servers.evefrontier.com, AWS Global Accelerator)
+13.248.184.148/32
+166.117.148.0/32

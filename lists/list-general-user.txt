@@ -1,0 +1,19 @@
+# Never leave this file empty
+# === EVE Frontier (CCP Games) — добавлено 12.12.2026 ===
+# поддомены учитываются автоматически (см. manual)
+#
+# игровой сервер + world-api + message-bridge + auth + artifacts + virtual-assets
+evefrontier.com
+# загрузка клиента игры (binaries) и ресурсов (resources) — именно тут ECONNRESET
+reitnorf.com
+# креативы/баннеры лаунчера (engine2, creatives2)
+extccp.com
+# фид обновлений лаунчера
+ccpgames.com
+# регистрация/аккаунты
+ccpeveweb.com
+# телеметрия лаунчера
+ninetailed.co
+# CDN-трейс и лаунчер-CDN (тоже ловили ECONNRESET)
+binaries.eveonline.com
+launcher-cdn.eveonline.com
